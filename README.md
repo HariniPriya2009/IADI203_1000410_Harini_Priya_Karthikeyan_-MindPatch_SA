@@ -1,5 +1,7 @@
 # IADI203_Harini_Priya_Karthikeyan_-MindPatch_SA
 
+Prototype Link: https://flock-citron-07117899.figma.site/
+
 indPatch 🌱
 Less scrolling. More little joys.
 MindPatch is a digital-wellness planner prototype designed to encourage
@@ -7,8 +9,6 @@ healthier screen-time habits and small, positive daily routines. It
 helps users check in with their mood, reflect on screen time, plan
 mindful activities, record gratitude, and build habits at their own
 pace.
-Project type: Student-designed AI prototype
-Course: CRS -- Artificial Intelligence
 
 🌼 Problem Statement
 Busy schedules and frequent device use can make it difficult to maintain
@@ -102,7 +102,7 @@ based on predefined rules.
 👩‍💻 Project Information
 - Project: MindPatch
 - Subject: CRS -- Artificial Intelligence
-- Student: \(Your Full Name\)
-- School: \(Your School Name\)
-- GitHub Repository: \(Add your repository link\)
+- Student: Harini Priya Karthikeyan
+- School: Jain Vidyalaya IB World School 
+- Prototype Link: https://flock-citron-07117899.figma.site/
 "Come as you are. Grow at your own pace."
