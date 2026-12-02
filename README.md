@@ -1,7 +1,7 @@
 # IADI203_Harini_Priya_Karthikeyan_-MindPatch_SA
 
 Prototype Link: https://flock-citron-07117899.figma.site/
-
+Canva Link    : https://canva.link/u1h9v9z1es2iqba
 MindPatch 🌱
 Less scrolling. More little joys.
 MindPatch is a digital-wellness planner prototype designed to encourage
