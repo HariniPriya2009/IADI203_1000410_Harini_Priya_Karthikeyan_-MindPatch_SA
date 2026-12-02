@@ -2,7 +2,7 @@
 
 Prototype Link: https://flock-citron-07117899.figma.site/
 
-indPatch 🌱
+MindPatch 🌱
 Less scrolling. More little joys.
 MindPatch is a digital-wellness planner prototype designed to encourage
 healthier screen-time habits and small, positive daily routines. It
